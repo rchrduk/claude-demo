@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Jane Doe",
+    "birthday": "01-15",
+    "work_anniversary": "06-01"
+  },
+  {
+    "name": "John Smith",
+    "birthday": "03-22",
+    "work_anniversary": "09-10"
+  },
+  {
+    "name": "Placeholder Colleague",
+    "birthday": "MM-DD",
+    "work_anniversary": "MM-DD"
+  }
+]
